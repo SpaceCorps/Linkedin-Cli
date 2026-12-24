@@ -1,17 +1,21 @@
-# LinkedIn CLI
+# LinkedIn CLI: fetch LinkedIn profiles and posts from your terminal
+
+[![LinkedIn CLI: fetch LinkedIn profiles and posts from your terminal](docs/og-image.png)](https://spacecorps.github.io/Linkedin-Cli/)
 
 [![Release](https://img.shields.io/github/v/release/SpaceCorps/Linkedin-Cli?color=blue&label=version)](https://github.com/SpaceCorps/Linkedin-Cli/releases/latest)
 [![CI](https://github.com/SpaceCorps/Linkedin-Cli/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/Linkedin-Cli/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-online-success)](https://spacecorps.github.io/Linkedin-Cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A blazing fast, native command-line tool and agent interface for scraping LinkedIn profiles and posts via Apify. Built in Rust for developers and autonomous AI workflows.
+**LinkedIn CLI** is a command-line tool that fetches LinkedIn profiles and posts through [Apify](https://apify.com). Pick only the profile sections you need and get clean YAML or JSON for a script or an AI agent. It is one native Rust binary; you need an Apify API token.
+
+[Install](#installation) · [Quickstart](#quickstart) · [Commands](#command-reference) · [Documentation](https://spacecorps.github.io/Linkedin-Cli/) · [AI agent guide](https://spacecorps.github.io/Linkedin-Cli/llms.txt)
 
 ---
 
 ## Highlights
 
-- ⚡ **Sub-3ms Startup**: Compiled as a native static binary with zero runtime dependencies. Executes in ~1–3 ms (compared to ~75 ms for managed runtimes).
+- ⚡ **Single Native Binary**: Written in Rust, with no .NET, Node.js or Python runtime to install.
 - 🔐 **OS Keystore Integration**: `linkedin login` prompts for your token securely and saves it to native OS vaults (macOS Keychain, Linux Secret Service / Keyutils, Windows DPAPI).
 - 🌐 **Profile & Post Scraping**: Powered by battle-tested Apify actors (`harvestapi~linkedin-profile-scraper` and `supreme_coder~linkedin-post`).
 - 🎯 **Selective Section Filtering**: Slashing LLM token consumption by extracting only the sections you need with `--include`.
@@ -119,6 +123,19 @@ linkedin agent-readme --json
 ```
 
 This returns structured guidance containing tool metadata, operational rules, and error-to-exit-code mappings.
+
+---
+
+## More SpaceCorps tools
+
+| Tool | What it does |
+|:---|:---|
+| [HeyReach CLI](https://github.com/SpaceCorps/Heyreach-Cli) | LinkedIn lead generation and campaign automation with HeyReach. |
+| [Twitter / X CLI](https://github.com/SpaceCorps/Twitter-Cli) | Search and scrape tweets, profiles and threads via Apify. |
+| [Reddit CLI](https://github.com/SpaceCorps/Reddit-Cli) | Search and scrape Reddit communities, posts and comments via Apify. |
+| [Product Hunt CLI](https://github.com/SpaceCorps/Producthunt-Cli) | Launches, products and topics from Product Hunt via Apify. |
+
+See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [SpaceCorps](https://spacecorps.tech), the team behind the [Space3d](https://github.com/SpaceCorps/Space3d) game engine and the space MMO [SpaceCorps 2027](https://play.spacecorps.tech/).
 
 ---
 
