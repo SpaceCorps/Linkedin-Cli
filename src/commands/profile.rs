@@ -86,10 +86,7 @@ pub fn is_included(name: &str, include: &HashSet<String>) -> bool {
         return true;
     }
     let with_s = format!("{lower}s");
-    if include.contains(&with_s) {
-        return true;
-    }
-    false
+    include.contains(&with_s)
 }
 
 pub fn filter_fields(data: &mut Value, include: &HashSet<String>) {
