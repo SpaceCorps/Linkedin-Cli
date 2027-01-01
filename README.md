@@ -141,5 +141,5 @@ See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [Spac
 
 ## License
 
-MIT License. Copyright (c) 2026 SpaceCorps.
+MIT License. Copyright (c) 2027 SpaceCorps.
 Original prototype created by Niels Bosma.
